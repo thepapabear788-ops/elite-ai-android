@@ -35,7 +35,7 @@ jobs:
       - name: Unpack Android project
         id: project
         run: |
-          unzip -q elite-ai-android-source.zip -d app-source
+          unzip -q elite_ai_android_source_final.zip -d app-source
           SETTINGS=$(find app-source -type f \( -name settings.gradle -o -name settings.gradle.kts \) -print -quit)
           if [ -z "$SETTINGS" ]; then
             echo "No Gradle settings file found in source ZIP."
