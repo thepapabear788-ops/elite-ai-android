@@ -45,4 +45,5 @@ dependencies {
     implementation("androidx.biometric:biometric:1.1.0")
     implementation("androidx.fragment:fragment-ktx:1.8.5")
     debugImplementation("androidx.compose.ui:ui-tooling")
+    implementation("com.google.ai.edge.litertlm:litertlm-android:0.20.0")
 }
